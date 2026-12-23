@@ -1,0 +1,3 @@
+# Steel Sirens store page mock-up: shared by link, not for search engines.
+User-agent: *
+Disallow: /

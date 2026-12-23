@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0420">
+<title>Steel Sirens: store page mock-up</title>
+<meta name="description" content="Steel Sirens: Los Angeles replaced its first responders with robots. Run the dispatch desk. Help is coming. Please hold.">
+<!-- Shared by link, not listed: kept out of search engines (robots.txt too). -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="store.css">
+<link rel="preload" as="image" href="assets/capsule-hero.webp" type="image/webp">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the game page</a>
+<div class="vhs" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <span class="mock-pill">Store page mock-up</span>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <span>All games</span><span aria-hidden="true">&rsaquo;</span><span>Simulation</span><span aria-hidden="true">&rsaquo;</span><span aria-current="page">Steel Sirens</span>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" aria-label="Steel Sirens">
+  <div class="hero-bg" aria-hidden="true">
+    <picture>
+      <source type="image/webp" srcset="assets/capsule-hero.webp">
+      <img src="assets/capsule-hero.jpg" alt="" width="1920" height="700" decoding="async" fetchpriority="high">
+    </picture>
+  </div>
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="hero-in">
+    <h1 class="logo" aria-label="Steel Sirens">
+      <span class="logo-word chrome" aria-hidden="true">STEEL</span>
+      <span class="logo-word chrome" aria-hidden="true">SIRENS</span>
+      <span class="logo-tag neon-script" aria-hidden="true">help is coming</span>
+    </h1>
+    <p class="hero-line">Los Angeles. The humans called in sick. <em>Forever.</em></p>
+  </div>
+</section>
+
+<main id="main" class="page">
+  <div class="title-row">
+    <h2 class="game-title">Steel Sirens</h2>
+    <div class="title-actions">
+      <button class="btn btn-wish" type="button" data-wish aria-pressed="false">
+        <span class="btn-icon" aria-hidden="true">&#9733;</span> <span data-wish-label>Wishlist</span>
+      </button>
+      <button class="btn btn-ghost" type="button" data-follow aria-pressed="false">Follow</button>
+    </div>
+  </div>
+
+  <div class="top">
+    <section class="media" aria-label="Trailer and screenshots">
+      <div class="player">
+        <video id="trailer" controls playsinline preload="metadata" poster="assets/trailer-poster.jpg"
+               width="1920" height="1080" aria-label="Steel Sirens trailer, 84 seconds">
+          <source src="assets/trailer-720.mp4" type="video/mp4" media="(max-width: 900px)">
+          <source src="assets/trailer-1080.mp4" type="video/mp4">
+          <source src="assets/trailer-720.mp4" type="video/mp4">
+          <track kind="captions" src="assets/trailer.vtt" srclang="en" label="English" default>
+          The trailer needs a browser that plays MP4 video. <a href="assets/trailer-1080.mp4">Download it</a> instead.
+        </video>
+        <button class="play-big" type="button" data-play aria-label="Play the trailer">
+          <span aria-hidden="true">&#9654;</span><span class="play-label">Watch the trailer</span>
+        </button>
+      </div>
+
+      <div class="strip-wrap">
+        <button class="strip-nav prev" type="button" data-strip="-1" aria-label="Earlier screenshots">&#8249;</button>
+        <ul class="strip" id="strip" aria-label="Screenshots: swipe or scroll for more">
+<!-- shots:start (written by assets.py from shots.py) -->
+          <li><button class="thumb" type="button" data-shot="0" aria-label="View screenshot 1 of 10: A house fire at night: two pumpers on Hoover Street, crews on hose lines, warning lights painting the street red and blue"><picture><source type="image/webp" srcset="assets/shots/fire-street-640.webp 640w, assets/shots/fire-street-1280.webp 1280w" sizes="(max-width: 700px) 80vw, 240px"><img src="assets/shots/fire-street-640.jpg" srcset="assets/shots/fire-street-640.jpg 640w, assets/shots/fire-street-1280.jpg 1280w" sizes="(max-width: 700px) 80vw, 240px" width="640" height="360" loading="lazy" decoding="async" alt="A house fire at night: two pumpers on Hoover Street, crews on hose lines, warning lights painting the street red and blue"></picture></button></li>
+          <li><button class="thumb" type="button" data-shot="1" aria-label="View screenshot 2 of 10: The ladder truck&#x27;s aerial raised to the roof of a burning house, its crew cutting a vent"><picture><source type="image/webp" srcset="assets/shots/aerial-640.webp 640w, assets/shots/aerial-1280.webp 1280w" sizes="(max-width: 700px) 80vw, 240px"><img src="assets/shots/aerial-640.jpg" srcset="assets/shots/aerial-640.jpg 640w, assets/shots/aerial-1280.jpg 1280w" sizes="(max-width: 700px) 80vw, 240px" width="640" height="360" loading="lazy" decoding="async" alt="The ladder truck&#x27;s aerial raised to the roof of a burning house, its crew cutting a vent"></picture></button></li>
+          <li><button class="thumb" type="button" data-shot="2" aria-label="View screenshot 3 of 10: A car crash on Sunset Boulevard: the heavy rescue crew cutting the driver out with the hydraulic tools"><picture><source type="image/webp" srcset="assets/shots/jaws-640.webp 640w, assets/shots/jaws-1280.webp 1280w" sizes="(max-width: 700px) 80vw, 240px"><img src="assets/shots/jaws-640.jpg" srcset="assets/shots/jaws-640.jpg 640w, assets/shots/jaws-1280.jpg 1280w" sizes="(max-width: 700px) 80vw, 240px" width="640" height="360" loading="lazy" decoding="async" alt="A car crash on Sunset Boulevard: the heavy rescue crew cutting the driver out with the hydraulic tools"></picture></button></li>
+          <li><button class="thumb" type="button" data-shot="3" aria-label="View screenshot 4 of 10: An ambulance on lights and siren down Sunset Boulevard at night, the traffic pulling over"><picture><source type="image/webp" srcset="assets/shots/sunset-run-640.webp 640w, assets/shots/sunset-run-1280.webp 1280w" sizes="(max-width: 700px) 80vw, 240px"><img src="assets/shots/sunset-run-640.jpg" srcset="assets/shots/sunset-run-640.jpg 640w, assets/shots/sunset-run-1280.jpg 1280w" sizes="(max-width: 700px) 80vw, 240px" width="640" height="360" loading="lazy" decoding="async" alt="An ambulance on lights and siren down Sunset Boulevard at night, the traffic pulling over"></picture></button></li>
+          <li><button class="thumb" type="button" data-shot="4" aria-label="View screenshot 5 of 10: The game&#x27;s interface over a house fire: the alerts, the calls, the scene tab with each job and patient"><picture><source type="image/webp" srcset="assets/shots/dispatch-640.webp 640w, assets/shots/dispatch-1280.webp 1280w" sizes="(max-width: 700px) 80vw, 240px"><img src="assets/shots/dispatch-640.jpg" srcset="assets/shots/dispatch-640.jpg 640w, assets/shots/dispatch-1280.jpg 1280w" sizes="(max-width: 700px) 80vw, 240px" width="640" height="360" loading="lazy" decoding="async" alt="The game&#x27;s interface over a house fire: the alerts, the calls, the scene tab with each job and patient"></picture></button></li>
+          <li><button class="thumb" type="button" data-shot="5" aria-label="View screenshot 6 of 10: Station 1 at night: its doors up and a pumper rolling out of its bay"><picture><source type="image/webp" srcset="assets/shots/station-640.webp 640w, assets/shots/station-1280.webp 1280w" sizes="(max-width: 700px) 80vw, 240px"><img src="assets/shots/station-640.jpg" srcset="assets/shots/station-640.jpg 640w, assets/shots/station-1280.jpg 1280w" sizes="(max-width: 700px) 80vw, 240px" width="640" height="360" loading="lazy" decoding="async" alt="Station 1 at night: its doors up and a pumper rolling out of its bay"></picture></button></li>
+          <li><button class="thumb" type="button" data-shot="6" aria-label="View screenshot 7 of 10: The crash on Sunset Boulevard under the strip malls&#x27; neon, the units&#x27; lights on the street"><picture><source type="image/webp" srcset="assets/shots/neon-640.webp 640w, assets/shots/neon-1280.webp 1280w" sizes="(max-width: 700px) 80vw, 240px"><img src="assets/shots/neon-640.jpg" srcset="assets/shots/neon-640.jpg 640w, assets/shots/neon-1280.jpg 1280w" sizes="(max-width: 700px) 80vw, 240px" width="640" height="360" loading="lazy" decoding="async" alt="The crash on Sunset Boulevard under the strip malls&#x27; neon, the units&#x27; lights on the street"></picture></button></li>
+          <li><button class="thumb" type="button" data-shot="7" aria-label="View screenshot 8 of 10: Far out over the city in the fog of war: only what the units and stations see is lit and in colour"><picture><source type="image/webp" srcset="assets/shots/fog-640.webp 640w, assets/shots/fog-1280.webp 1280w" sizes="(max-width: 700px) 80vw, 240px"><img src="assets/shots/fog-640.jpg" srcset="assets/shots/fog-640.jpg 640w, assets/shots/fog-1280.jpg 1280w" sizes="(max-width: 700px) 80vw, 240px" width="640" height="360" loading="lazy" decoding="async" alt="Far out over the city in the fog of war: only what the units and stations see is lit and in colour"></picture></button></li>
+          <li><button class="thumb" type="button" data-shot="8" aria-label="View screenshot 9 of 10: An incident&#x27;s debrief: its grade, what cost time and what would have saved it"><picture><source type="image/webp" srcset="assets/shots/debrief-640.webp 640w, assets/shots/debrief-1280.webp 1280w" sizes="(max-width: 700px) 80vw, 240px"><img src="assets/shots/debrief-640.jpg" srcset="assets/shots/debrief-640.jpg 640w, assets/shots/debrief-1280.jpg 1280w" sizes="(max-width: 700px) 80vw, 240px" width="640" height="360" loading="lazy" decoding="async" alt="An incident&#x27;s debrief: its grade, what cost time and what would have saved it"></picture></button></li>
+          <li><button class="thumb" type="button" data-shot="9" aria-label="View screenshot 10 of 10: East Hollywood at dusk from far out: the boulevards lit, the hills dark against a magenta sky"><picture><source type="image/webp" srcset="assets/shots/dusk-city-640.webp 640w, assets/shots/dusk-city-1280.webp 1280w" sizes="(max-width: 700px) 80vw, 240px"><img src="assets/shots/dusk-city-640.jpg" srcset="assets/shots/dusk-city-640.jpg 640w, assets/shots/dusk-city-1280.jpg 1280w" sizes="(max-width: 700px) 80vw, 240px" width="640" height="360" loading="lazy" decoding="async" alt="East Hollywood at dusk from far out: the boulevards lit, the hills dark against a magenta sky"></picture></button></li>
+<!-- shots:end -->
+        </ul>
+        <button class="strip-nav next" type="button" data-strip="1" aria-label="Later screenshots">&#8250;</button>
+      </div>
+    </section>
+
+    <aside class="side" aria-label="About the game in brief">
+      <picture class="capsule">
+        <source type="image/webp" srcset="assets/capsule-header.webp">
+        <img src="assets/capsule-header.jpg" width="920" height="430" decoding="async"
+             alt="Steel Sirens: the chrome logo over a pumper at a house fire at night">
+      </picture>
+      <p class="blurb">Los Angeles replaced its first responders with robots. Now you run the dispatch desk. Read vague
+        calls, send pumpers, a ladder truck, a heavy rescue and ambulances through real East Hollywood traffic, and command
+        your robot crews on scene before the fire, the smoke and the clock win. Everyone can be saved. If you're fast.</p>
+      <dl class="facts">
+        <div><dt>Release date</dt><dd>Coming soon. Please hold.</dd></div>
+        <div><dt>Developer</dt><dd>Station 1 (a robot)</dd></div>
+        <div><dt>Publisher</dt><dd>The Department of Automated Mercy</dd></div>
+      </dl>
+      <div class="tags" aria-label="Tags">
+        <span>Simulation</span><span>Real-time strategy</span><span>Management</span><span>Emergency services</span>
+        <span>Robots</span><span>Synthwave</span><span>Traffic</span><span>Fog of war</span><span>Pixel graphics</span>
+        <span>Dark humour</span><span>Los Angeles</span><span>Singleplayer</span>
+      </div>
+    </aside>
+  </div>
+
+  <section class="buy" aria-label="Wishlist">
+    <div class="buy-in">
+      <div>
+        <h3>Wishlist Steel Sirens</h3>
+        <p>Your wish is important to us. It will be answered in the order it was received.</p>
+      </div>
+      <button class="btn btn-wish btn-big" type="button" data-wish aria-pressed="false">
+        <span class="btn-icon" aria-hidden="true">&#9733;</span> <span data-wish-label>Add to your wishlist</span>
+      </button>
+    </div>
+  </section>
+
+  <div class="cols">
+    <article class="about">
+      <h3 class="section-h">About this game</h3>
+      <p class="lead">The humans called in sick. Forever. So the city did the sensible thing and bought robots: pumpers,
+        a ladder truck, a heavy rescue and ambulances, crewed by firefighters and paramedics that run on electricity,
+        optimism and a warranty that ran out in March.</p>
+      <p>You are the dispatcher. Calls come in late, vague and, one time in three, from the wrong address. You see only
+        what your units and stations see. The rest of Los Angeles is a rumour. Send the right units through real
+        traffic, get them there, then run the scene yourself: nobody works without an order.</p>
+
+      <figure class="about-fig">
+        <picture>
+          <source type="image/webp" srcset="assets/shots/aerial-1280.webp 1280w, assets/shots/aerial-1920.webp 1920w" sizes="(max-width: 1100px) 100vw, 760px">
+          <img src="assets/shots/aerial-1280.jpg" srcset="assets/shots/aerial-1280.jpg 1280w, assets/shots/aerial-1920.jpg 1920w" sizes="(max-width: 1100px) 100vw, 760px"
+               width="1280" height="720" loading="lazy" decoding="async" alt="The ladder truck's aerial raised to the roof of a burning house, hose lines on it">
+        </picture>
+        <figcaption>Ladder 1 puts its aerial on the roof. Its crew cut a vent; the people upstairs come down the ladder.</figcaption>
+      </figure>
+
+      <h4 class="feat-h"><span aria-hidden="true">01</span> Read the call, not the truth</h4>
+      <p>&ldquo;There was a loud bang and black smoke.&rdquo; Callers ring late, are vague, give the wrong address and ring
+        again to say it is getting worse. Call them back for the real one, or send a unit to find out.</p>
+
+      <h4 class="feat-h"><span aria-hidden="true">02</span> Real streets, real traffic</h4>
+      <p>East Hollywood, from OpenStreetMap: Sunset, Hollywood and Santa Monica Boulevards, Vermont Avenue, real signals
+        and speed limits, and 80 drivers with places to be. Cars pull over for lights and sirens, signals turn green for
+        you, and the ladder truck still has to make that corner.</p>
+
+      <h4 class="feat-h"><span aria-hidden="true">03</span> Fog of war</h4>
+      <p>You see about 70 metres round each unit and station. An incident shows as it was last seen. A unit that drives
+        past something reports it. A unit that finds nothing at an address says so, flatly.</p>
+
+      <h4 class="feat-h"><span aria-hidden="true">04</span> Run the scene</h4>
+      <p>Lay hose lines from the pumper and a supply line from the hydrant when the tank runs dry. Force the door, search
+        with the thermal camera, raise the aerial, cut the driver out with the hydraulic tools, treat each injury, and
+        carry the patient to the ambulance. Then drive them to a real hospital, through the same traffic.</p>
+
+      <figure class="about-fig">
+        <picture>
+          <source type="image/webp" srcset="assets/shots/jaws-1280.webp 1280w, assets/shots/jaws-1920.webp 1920w" sizes="(max-width: 1100px) 100vw, 760px">
+          <img src="assets/shots/jaws-1280.jpg" srcset="assets/shots/jaws-1280.jpg 1280w, assets/shots/jaws-1920.jpg 1920w" sizes="(max-width: 1100px) 100vw, 760px"
+               width="1280" height="720" loading="lazy" decoding="async" alt="The heavy rescue crew cutting a trapped driver out of a crashed car">
+        </picture>
+        <figcaption>Rescue 1's crew at a crash. The jaws are faster than an axe. Everything is faster than an axe.</figcaption>
+      </figure>
+
+      <h4 class="feat-h"><span aria-hidden="true">05</span> Fire kills. Everyone can be saved.</h4>
+      <p>Fires grow, smoke spreads ahead of the flames, and patients get worse until someone treats them. Every incident
+        can be won with a fast, right response, and every incident ends in a debrief that says, to the second, which part
+        of the delay was yours.</p>
+
+      <h4 class="feat-h"><span aria-hidden="true">06</span> Robots overheat</h4>
+      <p>Your crews need no air, but they do cook. Pull them out to cool before they shut down, then send someone in for
+        the ones that did. They are repaired at the station. They do not talk about it.</p>
+
+      <h4 class="feat-h"><span aria-hidden="true">07</span> The night shift</h4>
+      <p>An indigo sky glowing magenta on the horizon, neon on the strip malls, LED street lights, lit windows, and light
+        bars painting the street red and blue all the way down Sunset.</p>
+
+      <h4 class="feat-h"><span aria-hidden="true">08</span> And then there's the big one</h4>
+      <p>A 5.5-metre lifter mech on a low-loader that lifts cars off people, tears open walls and carries four patients at
+        once. It is slow, it is enormous and it does not fit down your street. <span class="soon">In development, pending
+        safety review.</span></p>
+
+      <h3 class="section-h">Overheard on channel 3</h3>
+      <p class="aside-note">In-universe radio chatter from the crews. Not reviews: nobody has played it yet, and the robots
+        were not asked for their opinion.</p>
+      <ul class="quotes">
+        <li><blockquote>&ldquo;I was told there would be a pension.&rdquo;</blockquote><cite>Pumper 1, Unit 4</cite></li>
+        <li><blockquote>&ldquo;On scene at 45 North Commonwealth. There is no fire. There is a man watering his lawn. He has asked us to leave.&rdquo;</blockquote><cite>Ambulance 3</cite></li>
+        <li><blockquote>&ldquo;I do not breathe smoke. I do, however, file complaints.&rdquo;</blockquote><cite>Rescue 1, Unit 2</cite></li>
+        <li><blockquote>&ldquo;Patient is stable. I am not.&rdquo;</blockquote><cite>Medic Car 1</cite></li>
+        <li><blockquote>&ldquo;Hydrant connected. Water is wet. Morale is a setting.&rdquo;</blockquote><cite>Pumper 2, Unit 1</cite></li>
+        <li><blockquote>&ldquo;Thermal camera shows one occupant, and my reflection. I look tired.&rdquo;</blockquote><cite>Ladder 1, Unit 3</cite></li>
+      </ul>
+
+      <aside class="memo" aria-label="A memo">
+        <p class="memo-h">MEMO: To all residents</p>
+        <p>Your new first responders are fully insured.*</p>
+        <p class="memo-fine">*Not insured. Coverage void in fire, smoke, water, traffic, Los Angeles, or any combination of
+          the above. Robots are not legally people. Response times are estimates. Estimates are feelings. Please hold.</p>
+      </aside>
+    </article>
+
+    <aside class="more" aria-label="Details">
+      <section class="box">
+        <h3 class="box-h">Features</h3>
+        <ul class="ticks">
+          <li>Real-time dispatch with fog of war</li>
+          <li>A traffic simulation of real Los Angeles streets</li>
+          <li>Robot crews you command on scene, job by job</li>
+          <li>House fires, gas leaks, car crashes, medical calls</li>
+          <li>Triage, treatment and hospital runs</li>
+          <li>Debriefs that explain every loss</li>
+          <li>Scenarios and endless free play</li>
+          <li>Day, dusk and a synthwave night</li>
+        </ul>
+      </section>
+      <section class="box">
+        <h3 class="box-h">Content notice</h3>
+        <p>Contains fire, smoke, car crashes, mild peril, robots with their feelings set to off, and municipal budgeting.</p>
+      </section>
+      <section class="box">
+        <h3 class="box-h">Languages</h3>
+        <p>English (interface and voice). Robot (voice).</p>
+      </section>
+    </aside>
+  </div>
+
+  <section class="sysreq" aria-labelledby="sysreq-h">
+    <h3 class="section-h" id="sysreq-h">System requirements <span class="mockish">(mock)</span></h3>
+    <div class="req-cols">
+      <div class="req">
+        <h4>Minimum</h4>
+        <dl>
+          <div><dt>OS</dt><dd>Windows 10 or 11, 64-bit</dd></div>
+          <div><dt>Processor</dt><dd>4 cores at 3 GHz</dd></div>
+          <div><dt>Memory</dt><dd>8 GB RAM</dd></div>
+          <div><dt>Graphics</dt><dd>A Vulkan 1.2 graphics card with 4 GB</dd></div>
+          <div><dt>Storage</dt><dd>2 GB available space</dd></div>
+          <div><dt>Notes</dt><dd>Robots included. Pension not included.</dd></div>
+        </dl>
+      </div>
+      <div class="req">
+        <h4>Recommended</h4>
+        <dl>
+          <div><dt>OS</dt><dd>Windows 11, 64-bit</dd></div>
+          <div><dt>Processor</dt><dd>6 cores at 3.5 GHz</dd></div>
+          <div><dt>Memory</dt><dd>16 GB RAM</dd></div>
+          <div><dt>Graphics</dt><dd>A Vulkan 1.2 graphics card with 8 GB</dd></div>
+          <div><dt>Storage</dt><dd>2 GB on an SSD</dd></div>
+          <div><dt>Notes</dt><dd>A good chair. It is a long shift.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="foot-mock"><strong>Store page mock-up.</strong> Not a real store listing, and nothing here is for sale: the
+    Wishlist button does nothing at all, which is also true of most wishlists.</p>
+  <p>Screenshots and trailer footage are from Steel Sirens in development, graded for the page; the lifter mech is a
+    sketch until it is in the game. Music and voices were made in code and with offline system voices. Fonts: Exo 2,
+    Chakra Petch, Mr Dafoe and VT323, under the SIL Open Font License (assets/fonts). Map data &copy; OpenStreetMap
+    contributors, available under the Open Database Licence.</p>
+  <p>The Department of Automated Mercy is not a real department. Station 1 is not a real station. The robots are not real
+    robots. The traffic is, unfortunately, real.</p>
+</footer>
+
+<div class="wishbar" aria-hidden="false">
+  <span class="wishbar-t">Steel Sirens</span>
+  <button class="btn btn-wish" type="button" data-wish aria-pressed="false"><span class="btn-icon" aria-hidden="true">&#9733;</span> <span data-wish-label>Wishlist</span></button>
+</div>
+
+<div class="toast" role="status" aria-live="polite" hidden></div>
+
+<dialog class="lightbox" id="lightbox" aria-label="Screenshot">
+  <figure>
+    <img id="lb-img" alt="">
+    <figcaption id="lb-cap"></figcaption>
+  </figure>
+  <button class="lb-btn lb-prev" type="button" data-lb="-1" aria-label="Previous screenshot">&#8249;</button>
+  <button class="lb-btn lb-next" type="button" data-lb="1" aria-label="Next screenshot">&#8250;</button>
+  <button class="lb-close" type="button" data-lb-close aria-label="Close">&times;</button>
+</dialog>
+
+<script src="store.js"></script>
+</body>
+</html>
